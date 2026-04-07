@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Allow: /sign-in
+Allow: /sign-up
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /clients
+Disallow: /services
+Disallow: /appointments
+Disallow: /mfa-verify
+
+Sitemap: https://gracely.com.br/sitemap.xml
